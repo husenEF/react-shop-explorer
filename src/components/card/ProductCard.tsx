@@ -17,15 +17,14 @@ const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
   };
 
   const handleAddToCart = (e: React.MouseEvent) => {
-    e.preventDefault(); // Prevent navigation to detail page when clicking button
+    e.preventDefault();
     addToCart(product);
   };
 
-  // Fallback image if API image is broken (common with fake APIs)
   const displayImage =
     imageError || !product.images[0]
       ? "https://picsum.photos/400/400?random=" + product.id
-      : product.images[0].replace(/["[\]]/g, ""); // Clean up dirty URLs often found in this API
+      : product.images[0].replace(/["[\]]/g, "");
 
   return (
     <Link

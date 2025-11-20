@@ -10,7 +10,6 @@ const CartProvider = ({ children }: { children?: React.ReactNode }) => {
     return savedCart ? JSON.parse(savedCart) : [];
   });
 
-  // Persistence effect
   useEffect(() => {
     localStorage.setItem("cart-storage", JSON.stringify(items));
   }, [items]);

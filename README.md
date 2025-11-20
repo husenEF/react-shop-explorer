@@ -24,7 +24,7 @@ A simple e-commerce application built with React, Vite, and TypeScript.
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/gemini-cli/react-shop.git
+    git clone git@github.com:husenEF/react-shop-explorer.git
     cd react-shop
     ```
 2.  Install the dependencies:

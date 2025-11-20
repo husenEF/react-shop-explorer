@@ -48,7 +48,6 @@ const ProductDetail: React.FC = () => {
 
   const handleImageError = () => setImageError(true);
 
-  // Clean image URL
   const displayImage =
     imageError || !product.images[0]
       ? "https://picsum.photos/800/800?random=" + product.id

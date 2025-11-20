@@ -1,6 +1,7 @@
 import type { Category } from "@/types/Category";
 import type { Product } from "@/types/Product";
 
+// TODO: move into env
 const API_URL = "https://api.escuelajs.co/api/v1";
 
 export const fetchProducts = async (
@@ -42,7 +43,6 @@ export const fetchCategories = async (): Promise<Category[]> => {
   if (!response.ok) {
     throw new Error("Network response was not ok");
   }
-  // Limit categories for cleaner UI
   const data = await response.json();
   return data.slice(0, 5);
 };
